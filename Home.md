@@ -37,5 +37,10 @@ When troubleshooting the display on the 7segments, we check each segment individ
 
 
 
+[mysubpage](https://github.com/toto240325/data/wiki/my-subpage)
+
+next text
+
+
 
 
