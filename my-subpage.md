@@ -9,6 +9,6 @@ print("test")
 
 and these are comments
 
-main page : 
-https://github.com/toto240325/data/wiki
+main page :  https://github.com/toto240325/data/wiki
+
 [back to main page](https://github.com/toto240325/data/wiki)
