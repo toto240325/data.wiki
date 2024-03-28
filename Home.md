@@ -4,17 +4,38 @@ Welcome to the data wiki!
 
 this is a test
 
-## section 1
-test
+## Preparation of the code
 
-## section 2
-dklfjsdklf qf
-sfsklfjsdlfjdfjslfjs
-fs
-f
-ff
-### section 3
-test
+Programming of all components individually on the breadboard
+
+
+## Preparation of the PBC
+
+...
+
+## After receiving the PCB
+
+Checking that all components works individually on the board
+
+### The 3 leds
+
+OK !
+
+### The DHT-11 temperature sensor
+
+OK, but we realise we inverted VCC and GND on the PCB, so we will have to change a bit our plans when will will solder in the definitive position
+
+### The 74LS47 and 7segments
+
+We realiase there are several things wrong.
+
+#### 7segments
+
+When troubleshooting the display on the 7segments, we check each segment individually to realize that :
+- segment c is out of order on one of the 7segments
+- segments e and g are out of order on the other 7segments
+
+
 
 
 
