@@ -1,4 +1,4 @@
-Welcome to the data wiki!
+![Smart Fan (AI Generated)](https://github.com/toto240325/data/blob/86c8ebc4e7845dd615aaee2e4a2025efc689a097/images/smart_fan.jpg)Welcome to the data wiki!
 
 # title
 
