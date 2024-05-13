@@ -13,6 +13,14 @@ Programming of all components individually on the breadboard
 
 ...
 
+![image](https://github.com/toto240325/data/assets/13684831/d9e2c2cf-fbb2-4bb0-a7ad-8d05e987793f)
+
+
+
+
+
+
+
 ## After receiving the PCB
 
 Checking that all components works individually on the board
